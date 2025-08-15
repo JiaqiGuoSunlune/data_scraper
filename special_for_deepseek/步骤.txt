@@ -1,0 +1,7 @@
+1. 先找到deepseek的仓库
+2. 下载对应的模型文件
+3. DeepSeek-R1/config.json修改此文件删除不需要的层，通过修改模型的layer num实现
+4. DeepSeek-R1/model.safetensors.index.json
+5. 先把模型跑起来，使用transformers库，FP8有特殊的linear，然后替换linear进行拟数
+6. 抓下来后会存成.pt文件，torch各种格式对.pt文件进行转换
+7. 把数据传到106服务器
